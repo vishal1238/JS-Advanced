@@ -46,10 +46,8 @@
         `Event Type: ${event.type}`;
     };
 
-    // ✅ Correct event names and variable
-    // Fire only when user leaves the input (not while typing)
-    // inputElem.addEventListener("blur", handleInputEvent);       // when user clicks away
-    myInput.addEventListener("change", handleInputEvent); // when mouse leaves box
+    inputElem.addEventListener("blur", handleInputEvent);       
+    myInput.addEventListener("change", handleInputEvent);
   </script>
 </body>
 </html>
